@@ -7,9 +7,3 @@
 	* [Yakitoro v1.1.0](https://drive.google.com/file/d/1GdVkD_tJxNJViSnN_HUrLoTtJcO5_Nie/view?usp=sharing)
 	* [Yakitoro v1.1.1](https://drive.google.com/file/d/1jNoIMg2WYs9hyI_C4xJTjxe8_oqHEExq/view?usp=sharing)
 
-
-* [Implementación](https://drive.google.com/drive/folders/1ihOuUUtIy4xRWwj9ROGHorrOBXhQbTW_)
-
-* [Pruebas](https://drive.google.com/drive/folders/1Xz4N9dtsThitvIXT8j26NvLH9A4v6IyY)
-
-
