@@ -1,0 +1,2 @@
+A pesar de los inconvenientes encontrados, ya que somos un grupo de 4 personas, en vez de 6, hemos trabajado desde mi punto de vista bien en equipo, hemos formado un buen grupo, y hemos intentado llevar a cabo la practica de la mejor manera sin tener en cuenta las adversidades. 
+En cuánto a lo técnico, desde mi punto de vista, ha sido interesante trabajar con Git Hub, y una buena forma de empezar a trabajar en grupo, y compartiendo a través de esta herramienta. Esperemos conseguir nuestro objetivo.
