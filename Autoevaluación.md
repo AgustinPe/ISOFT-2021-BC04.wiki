@@ -6,7 +6,9 @@ Al fin y al cabo la práctica se ha podido realizar, pero con un poco de retraso
 
 # Agustín Pérez Gómez
 Para explicar bien mi experiencia personal primero pondré en contexto, he llegado este año a Ciudad Real desde otro campus, por ello desconocía entornos de trabajo que aquí ya se usaban de antemano, como eclipse o Paradigm. Dicho esto, la verdad es que empecé el proyecto con el miedo de ralentizar el trabajo de mis compañeros, pero no solo no ha sido así, aunque si bien es verdad que un poco de retraso en las tareas ha sido debido a esto, gracias a la ayuda de mis tres compañeros he podido aprender a manejarme en estos entornos con soltura, lo cual es muy agradecer. No hubo nunca problema a la hora de tomar decisiones, puesto que somos solo cuatro miembros nos vimos forzados a minimizar el alcance de nuestro proyecto desde el principio y nos pusimos de acuerdo muy rápido.
+
 Algo que mejoraría de las practicas yo creo que es el seguimiento por parte del profesor, me he dado cuenta de que ahora que llega el momento de entregarlo no sabemos hasta qué punto estará bien nuestro proyecto, quizá si hubiese una evaluación o variasen el transcurso del proyecto ayudaría a encaminarlo y cambiar la forma de enfoque del equipo. He de decir que se agradece que no se haga mucho hincapié en la implementación pues el tiempo que requiere este proyecto se elevaría muchísimo.
+
 Para terminar creo que hay bastantes conceptos de teoría reflejados en este trabajo, lo cual ayuda mucho a estudiarlos y comprenderlos de manera más rápida y sencilla, aparte de que te fuerza a elle. Quiero terminar agradeciendo el trabajo de mi equipo y la colaboración de todos los miembros hasta el final.
 
 
