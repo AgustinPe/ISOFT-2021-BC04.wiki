@@ -4,7 +4,7 @@ A pesar de que empezamos un poco tarde ya que no teníamos claro el alcance ni e
 # Pedro Palencia Quiñones
 
 
-# Agustin Pérez Gómez
+# Agustín Pérez Gómez
 
 
 # Iván Ruiz Ruiz
